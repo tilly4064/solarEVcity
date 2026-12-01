@@ -296,7 +296,7 @@
 
     const map = new maplibregl.Map({
       container: "map", center: [134.5, -26.5], zoom: 3.7, pitch: 0, bearing: 0, attributionControl: true,
-      style: { version:8, sources: { "carto": { type:"raster", tiles:["https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"], tileSize:256, attribution:"© OpenStreetMap contributors © CARTO" } }, layers:[{ id:"carto", type:"raster", source:"carto", paint:{ "raster-opacity":0.92 } }] }
+      style: { version:8, sources: { "carto": { type:"raster", tiles: ["https://basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_5i8z_1_f78362cd5bcba7a3255d7703"], tileSize:256, attribution:"© OpenStreetMap contributors © CARTO" } }, layers:[{ id:"carto", type:"raster", source:"carto", paint:{ "raster-opacity":0.92 } }] }
     });
     map.addControl(new maplibregl.NavigationControl({ showCompass:true }), "top-right");
     map.addControl(new maplibregl.ScaleControl({ maxWidth:160, unit:"metric" }), "bottom-right");
